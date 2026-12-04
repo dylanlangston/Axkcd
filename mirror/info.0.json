@@ -1,14 +1,14 @@
 {
-  "month": "11",
-  "num": 3331,
+  "month": "12",
+  "num": 3332,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Home Advice",
+  "safeTitle": "Dark Water",
   "transcript": "",
-  "alt": "\u0027Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.\u0027",
-  "img": "3331/home_advice.png",
-  "title": "Home Advice",
-  "day": "30",
+  "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that\u0027s water is much larger than the fraction of your body that\u0027s dark matter.",
+  "img": "3332/dark_water.png",
+  "title": "Dark Water",
+  "day": "2",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
