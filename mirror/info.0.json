@@ -1,14 +1,14 @@
 {
   "month": "12",
-  "num": 3332,
+  "num": 3333,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Dark Water",
+  "safeTitle": "Canal Construction",
   "transcript": "",
-  "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that\u0027s water is much larger than the fraction of your body that\u0027s dark matter.",
-  "img": "3332/dark_water.png",
-  "title": "Dark Water",
-  "day": "2",
+  "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+  "img": "3333/canal_construction.png",
+  "title": "Canal Construction",
+  "day": "4",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
