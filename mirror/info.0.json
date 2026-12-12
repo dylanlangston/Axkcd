@@ -1,14 +1,14 @@
 {
   "month": "12",
-  "num": 3335,
+  "num": 3336,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Restrictions",
+  "safeTitle": "Bank Exchange",
   "transcript": "",
-  "alt": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
-  "img": "3335/restrictions.png",
-  "title": "Restrictions",
-  "day": "9",
+  "alt": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+  "img": "3336/bank_exchange.png",
+  "title": "Bank Exchange",
+  "day": "11",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
