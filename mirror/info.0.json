@@ -1,14 +1,14 @@
 {
   "month": "12",
-  "num": 3339,
+  "num": 3340,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Monthly",
+  "safeTitle": "Landing Rockets",
   "transcript": "",
-  "alt": "I don\u0027t see why they say to do a test restore from backup so often. A lot of the time it doesn\u0027t work and we lose everything!",
-  "img": "3339/monthly.png",
-  "title": "Monthly",
-  "day": "18",
+  "alt": "It\u0027s just that it\u0027s not on the aerospace licensing exam for Earth, so we never had to learn it.",
+  "img": "3340/landing_rockets.png",
+  "title": "Landing Rockets",
+  "day": "21",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
