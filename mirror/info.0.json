@@ -1,14 +1,14 @@
 {
   "month": "12",
-  "num": 3340,
+  "num": 3341,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Landing Rockets",
+  "safeTitle": "Observatory",
   "transcript": "",
-  "alt": "It\u0027s just that it\u0027s not on the aerospace licensing exam for Earth, so we never had to learn it.",
-  "img": "3340/landing_rockets.png",
-  "title": "Landing Rockets",
-  "day": "21",
+  "alt": "And we keep having to swivel the telescope to avoid the sun. I\u0027m gonna try to switch to the shift with lots of little stars instead of one big one.",
+  "img": "3341/observatory.png",
+  "title": "Observatory",
+  "day": "23",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
