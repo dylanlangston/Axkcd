@@ -1,14 +1,14 @@
 {
   "month": "12",
-  "num": 3342,
+  "num": 3343,
   "link": "",
   "year": "2026",
   "news": "",
-  "safeTitle": "Triple Slit Experiment",
+  "safeTitle": "Leap Seconds",
   "transcript": "",
-  "alt": "Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.",
-  "img": "3342/triple_slit_experiment.png",
-  "title": "Triple Slit Experiment",
-  "day": "25",
+  "alt": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we\u0027ll be back on schedule.",
+  "img": "3343/leap_seconds.png",
+  "title": "Leap Seconds",
+  "day": "28",
   "baseUri": "https://dylanlangston.github.io/Axkcd/"
 }
